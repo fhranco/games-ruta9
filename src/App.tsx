@@ -304,7 +304,17 @@ export default function App() {
 
 
       {/* Contenedor Flex Central para Agrupar las Tarjetas y los Puntos de Navegación Exactamente Juntos */}
-      <div className="relative flex-1 w-full flex flex-col justify-center items-center pt-24 pb-8 overflow-hidden z-10">
+      <div className="relative flex-1 w-full flex flex-col justify-center items-center pt-28 pb-8 overflow-hidden z-10">
+
+        {/* Título de sección: llena el vacío de arriba y dice qué hacer */}
+        <div className="text-center mb-10 px-8">
+          <h2 className="text-4xl md:text-5xl font-black italic uppercase tracking-tighter text-white">
+            Elige tu juego
+          </h2>
+          <p className="text-[11px] md:text-xs font-bold text-white/35 uppercase tracking-[0.35em] mt-4">
+            Gana premios reales en tu tarjeta Ruta 9
+          </p>
+        </div>
         
         {/* Main Horizontal Slider (Fijado a la altura exacta de las tarjetas) */}
         <main 
@@ -324,7 +334,7 @@ export default function App() {
                 <button
                   onClick={() => setActiveGame(game.id)}
                   onPointerDown={() => setActiveGame(game.id)}
-                  className="group relative w-full h-full bg-r9-charcoal/40 backdrop-blur-xl border border-white/5 rounded-[3.5rem] overflow-hidden flex flex-col items-center justify-center p-12 transition-all duration-500 hover:scale-[1.02] hover:border-r9-red/30 active:scale-[0.98] shadow-2xl select-none animate-fade-in"
+                  className="group relative w-full h-full bg-r9-charcoal/70 backdrop-blur-xl border border-white/10 rounded-[3.5rem] overflow-hidden flex flex-col items-center justify-center p-12 transition-all duration-500 hover:scale-[1.02] hover:border-r9-red/30 active:scale-[0.98] shadow-2xl select-none animate-fade-in"
                 >
                   {/* Game Icon Container */}
                   <div className="relative z-20 w-40 h-40 rounded-[3rem] bg-r9-dark flex items-center justify-center border border-white/5 group-hover:border-r9-red transition-all duration-700 shadow-[0_20px_50px_rgba(0,0,0,0.5)] overflow-hidden">
@@ -349,7 +359,7 @@ export default function App() {
                   </div>
 
                   {/* Launch Button */}
-                  <div className="absolute bottom-12 z-20 flex flex-col items-center gap-3 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-6 group-hover:translate-y-0">
+                  <div className="absolute bottom-12 z-20 flex flex-col items-center gap-3 opacity-100">
                      <div className="px-10 py-3 bg-r9-red text-white text-xs font-black uppercase tracking-[0.3em] rounded-full shadow-[0_10px_40px_rgba(210,31,45,0.4)] hover:bg-r9-red/90 transition-colors">
                        INICIAR JUEGO
                      </div>
